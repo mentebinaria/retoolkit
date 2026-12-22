@@ -13,7 +13,7 @@
 ; See the License for the specific language governing permissions and
 ; limitations under the License.
 
-; v1.5.3
+; v1.5.4
 ; https://github.com/m417z/UWPSpy
 
 [Components]

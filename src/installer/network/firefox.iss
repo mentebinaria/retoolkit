@@ -12,7 +12,7 @@
 ; See the License for the specific language governing permissions and
 ; limitations under the License.
 
-; v150.0.3
+; v161.0.1
 ; https://www.firefox.com
 
 [Components]
@@ -22,4 +22,4 @@ Name: "network\firefox"; Description: "Mozilla Firefox"; Types: full;
 Source: "{#MySrcDir}\network\firefox\*"; DestDir: "{app}\network\firefox"; Components: "network\firefox"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Run]
-Filename: "{app}\network\firefox\Firefox Setup 150.0.3.exe"; Parameters: "/s";  Components: "network\firefox"; Flags: waituntilterminated
+Filename: "{app}\network\firefox\Firefox Setup 161.0.1.exe"; Parameters: "/s";  Components: "network\firefox"; Flags: waituntilterminated

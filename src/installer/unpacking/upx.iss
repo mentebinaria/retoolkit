@@ -13,7 +13,7 @@
 ; See the License for the specific language governing permissions and
 ; limitations under the License.
 
-; v5.2.0
+; v5.3.1
 ; https://github.com/upx/upx
 
 [Components]

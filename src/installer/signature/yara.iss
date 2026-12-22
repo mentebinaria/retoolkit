@@ -13,7 +13,7 @@
 ; See the License for the specific language governing permissions and
 ; limitations under the License.
 
-; v4.5.5
+; v4.6.0
 ; https://github.com/VirusTotal/yara
 
 [Components]

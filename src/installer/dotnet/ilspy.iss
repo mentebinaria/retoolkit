@@ -13,14 +13,14 @@
 ; See the License for the specific language governing permissions and
 ; limitations under the License.
 
-; v11.0
+; v11.3
 ; https://github.com/icsharpcode/ILSpy
 
 [Components]
 Name: "dotnet\ilspy"; Description: "ILSpy"; Types: full;
 
 [Files]
-Source: "{#MySrcDir}\dotnet\ilspy\*"; DestDir: "{app}\dotnet\ilspy"; Components: "dotnet\ilspy"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "{#MySrcDir}\dotnet\ILSpy\*"; DestDir: "{app}\dotnet\ilspy"; Components: "dotnet\ilspy"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Icons]
 Name: "{group}\{#MyAppName}\ILSpy"; Filename: "{app}\dotnet\ilspy\ILSpy.exe"; Components: "dotnet\ilspy"

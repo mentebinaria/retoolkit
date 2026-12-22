@@ -13,7 +13,7 @@
 ; See the License for the specific language governing permissions and
 ; limitations under the License.
 
-; v9.4.0
+; v10.0.0
 ; https://github.com/mandiant/capa
 
 [Components]

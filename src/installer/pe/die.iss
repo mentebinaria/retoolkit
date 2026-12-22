@@ -12,7 +12,7 @@
 ; See the License for the specific language governing permissions and
 ; limitations under the License.
 
-; v3.10
+; v4.0.0
 ; https://github.com/horsicq/DIE-engine
 
 [Components]

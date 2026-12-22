@@ -13,11 +13,11 @@
 ; See the License for the specific language governing permissions and
 ; limitations under the License.
 
-; v3.4
+; v3.4.1
 ; https://github.com/mandiant/GoReSym
 
 [Components]
 Name: "go\goresym"; Description: "GoReSym"; Types: full;
 
 [Files]
-Source: "{#MySrcDir}\go\goresym\goresym.exe"; DestDir: "{app}\bin"; Components: "go\goresym"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "{#MySrcDir}\go\goresym\GoReSym.exe"; DestDir: "{app}\bin"; Components: "go\goresym"; Flags: ignoreversion recursesubdirs createallsubdirs

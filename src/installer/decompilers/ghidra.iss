@@ -13,7 +13,7 @@
 ; See the License for the specific language governing permissions and
 ; limitations under the License.
 
-; v12.1.3
+; v12.2
 ; https://github.com/NationalSecurityAgency/ghidra/
 
 [Components]
