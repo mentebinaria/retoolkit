@@ -14,10 +14,10 @@
 ; limitations under the License.
 
 #define MyAppName "retoolkit"
-#define MyAppVersion "2026.04"
+#define MyAppVersion "2026.12"
 #define MyAppPublisher "Mente Binária"
 #define MyAppURL "https://github.com/mentebinaria/retoolkit"
-#define MySrcDir "Z:\d\ret"
+#define MySrcDir "Y:\ret"
 
 [Setup]
 AppId={{BB46345D-F5E9-408E-AA39-64A5EDD92E30}
@@ -33,9 +33,10 @@ DefaultGroupName={#MyAppName}
 ; PrivilegesRequired=lowest
 OutputBaseFilename={#MyAppName}_{#MyAppVersion}_setup
 WizardStyle=modern
-Compression=none
-DiskSpanning=yes
-SetupIconFile="..\..\assets\retoolkit.ico"
+Compression=lzma2/ultra64
+SolidCompression=yes
+DiskSpanning=no
+SetupIconFile="Y:\ret\retoolkit.ico"
 UninstallDisplayIcon="{app}\sendto+\retoolkit.ico"
 ArchitecturesInstallIn64BitMode=x64os
 UsePreviousTasks=yes
@@ -254,7 +255,7 @@ begin
     if Pos(';' + Uppercase(Path) + ';', ';' + Uppercase(Paths) + ';') > 0 then exit;
 
     { App string to the end of the path variable }
-    Paths := Paths + ';'+ Path //+';'
+    Paths := Paths + ';'+ Path;
 
     { Overwrite (or create if missing) path environment variable }
     if RegWriteStringValue(HKEY_CURRENT_USER, 'Environment', 'Path', Paths)

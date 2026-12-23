@@ -12,7 +12,7 @@
 ; See the License for the specific language governing permissions and
 ; limitations under the License.
 
-; v3.1.1
+; v3.2.0
 ; https://github.com/mandiant/flare-floss
 
 [Components]

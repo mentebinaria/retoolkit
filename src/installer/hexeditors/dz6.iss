@@ -1,3 +1,4 @@
+; Copyright 2021-2026 Fernando Mercês
 ; Copyright 2026 Danielly Nunes
 ;
 ; Licensed under the Apache License, Version 2.0 (the "License");
@@ -12,7 +13,7 @@
 ; See the License for the specific language governing permissions and
 ; limitations under the License.
 
-; v0.7.1
+; v0.8.0
 ; https://github.com/mentebinaria/dz6
 
 [Components]

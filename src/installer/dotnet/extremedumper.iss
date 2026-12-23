@@ -19,7 +19,7 @@
 Name: "dotnet\extremedumper"; Description: "ExtremeDumper"; Types: full;
 
 [Files]
-Source: "{#MySrcDir}\dotnet\extremedumper\*"; DestDir: "{app}\dotnet\extremedumper"; Components: "dotnet\extremedumper"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "{#MySrcDir}\dotnet\ExtremeDumper\*"; DestDir: "{app}\dotnet\extremedumper"; Components: "dotnet\extremedumper"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Icons]
 Name: "{group}\{#MyAppName}\ExtremeDumper (x86)"; Filename: "{app}\dotnet\extremedumper\ExtremeDumper-x86.exe"; Components: "dotnet\extremedumper"

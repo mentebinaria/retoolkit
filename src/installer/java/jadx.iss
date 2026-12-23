@@ -13,7 +13,7 @@
 ; See the License for the specific language governing permissions and
 ; limitations under the License.
 
-; v1.5.6
+; v1.5.7
 ; https://github.com/skylot/jadx
 
 [Components]
@@ -23,5 +23,5 @@ Name: "java\jadx"; Description: "Dex to Java decompiler (JADX)"; Types: full; Ch
 Source: "{#MySrcDir}\java\jadx\*"; DestDir: "{app}\java\jadx"; Components: "java\jadx"; Flags: ignoreversion recursesubdirs createallsubdirs; Check: Is64BitInstallMode
 
 [Icons]
-Name: "{group}\{#MyAppName}\JADX"; Filename: "{app}\java\jadx\bin\jadx-gui.bat"; Components: "java\jadx";
-Name: "{app}\sendto+\sendto\Java\JADX"; Filename: "{app}\java\jadx\bin\jadx-gui.bat"; Components: "java\jadx";
+Name: "{group}\{#MyAppName}\JADX"; Filename: "{app}\java\jadx\jadx-gui-1.5.7.exe"; WorkingDir: "{app}\java\jadx"; Components: "java\jadx";
+Name: "{app}\sendto+\sendto\Java\JADX"; Filename: "{app}\java\jadx\jadx-gui-1.5.7.exe"; WorkingDir: "{app}\java\jadx"; Components: "java\jadx";

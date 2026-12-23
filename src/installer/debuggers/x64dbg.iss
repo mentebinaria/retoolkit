@@ -26,7 +26,7 @@ Source: "{#MySrcDir}\debuggers\x64dbg\*"; DestDir: "{app}\debuggers\x64dbg"; Com
 Name: "{group}\{#MyAppName}\x64dbg"; Filename: "{app}\debuggers\x64dbg\release\x96dbg.exe"; Components: "debuggers\x64dbg"
 Name: "{app}\sendto+\sendto\Debuggers\x64dbg"; Filename: "{app}\debuggers\x64dbg\release\x96dbg.exe"; Components: "debuggers\x64dbg"
 ; Documentation
-Name: "{app}\sendto+\sendto\Documentation\x64dbg"; Filename: "{app}\debuggers\x64dbg\release\x64dbg.chm"; Components: "debuggers\x64dbg"
+Name: "{app}\sendto+\sendto\Documentation\x64dbg"; Filename: "https://github.com/x64dbg/x64dbg/wiki"; Components: "debuggers\x64dbg"
 
 ; Scripts
 

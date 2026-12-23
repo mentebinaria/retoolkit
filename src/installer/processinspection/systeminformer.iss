@@ -13,7 +13,7 @@
 ; See the License for the specific language governing permissions and
 ; limitations under the License.
 
-; v3.2.25011.2103
+; v4.0.26241.138
 ; https://systeminformer.sourceforge.io/
 
 [Components]
