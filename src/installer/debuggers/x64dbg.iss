@@ -29,14 +29,13 @@ Name: "{app}\sendto+\sendto\Debuggers\x64dbg"; Filename: "{app}\debuggers\x64dbg
 Name: "{app}\sendto+\sendto\Documentation\x64dbg"; Filename: "https://help.x64dbg.com/en/latest/"; Components: "debuggers\x64dbg"
 
 ; Scripts
-
+; https://github.com/x64dbg/Scripts
 [Components]
 Name: "debuggers\x64dbg\scripts"; Description: "x64dbg Scripts"; Types: full;
 [Files]
 Source: "{#MySrcDir}\debuggers\x64dbg\scripts\*"; DestDir: "{app}\debuggers\x64dbg\scripts"; Components: "debuggers\x64dbg\scripts"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 ; Plugins
-
 [Components]
 Name: "debuggers\x64dbg\plugins"; Description: "x64dbg Plugins"; Types: full compact;
 
