@@ -14,7 +14,7 @@
 ; limitations under the License.
 
 ; v0.4.15200.000
-; https://rammerlabs.alidml.ru/download/peanatomist/current
+; https://rammerlabs.alidml.ru/en/peanatomist.html
 
 [Components]
 Name: "pe\peanatomist"; Description: "PEAnatomist"; Types: full;
