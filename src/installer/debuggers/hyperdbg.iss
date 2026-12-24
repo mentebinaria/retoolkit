@@ -13,10 +13,10 @@
 ; See the License for the specific language governing permissions and
 ; limitations under the License.
 
-; v0.25 https://github.com/HyperDbg/HyperDbg
+; v0.25.1 https://github.com/HyperDbg/HyperDbg
 
 [Components]
 Name: "debuggers\hyperdbg"; Description: "HyperDbg"; Types: full; Check: Is64BitInstallMode
 
 [Files]
-Source: "{#MySrcDir}\debuggers\hyperdbg\*"; DestDir: "{app}\debuggers\hyperdbg"; Components: "debuggers\hyperdbg"; Flags: ignoreversion recursesubdirs createallsubdirs; Check: Is64BitInstallMode
+Source: "{#MySrcDir}\debuggers\hyperdbg\*"; Excludes: "*.pdb"; DestDir: "{app}\debuggers\hyperdbg"; Components: "debuggers\hyperdbg"; Flags: ignoreversion recursesubdirs createallsubdirs; Check: Is64BitInstallMode
