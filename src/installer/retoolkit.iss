@@ -300,7 +300,8 @@ begin
       if WizardIsComponentSelected('ole\lessmsi') then EnvAddPath(ExpandConstant('{app}') + '\ole\lessmsi');
       if WizardIsComponentSelected('ole\officemalscanner') then EnvAddPath(ExpandConstant('{app}') + '\ole\officemalscanner');
       if WizardIsComponentSelected('processinspection\observer') then EnvAddPath(ExpandConstant('{app}') + '\processinspection\observer');
-      if WizardIsComponentSelected('programming\winpython') then EnvAddPath(ExpandConstant('{app}') + '\programming\winpython\python');
+      if WizardIsComponentSelected('programming\devcpp') then EnvAddPath(ExpandConstant('{app}') + '\TDM-GCC-64\bin');
+      if WizardIsComponentSelected('programming\python') then EnvAddPath(ExpandConstant('{app}') + '\programming\python');
       if WizardIsComponentSelected('utilities\winapiexec') then EnvAddPath(ExpandConstant('{app}') + '\utilities\winapiexec');
     end
 end;
@@ -317,7 +318,8 @@ begin
       EnvRemovePath(ExpandConstant('{app}') + '\ole\lessmsi');
       EnvRemovePath(ExpandConstant('{app}') + '\ole\officemalscanner');
       EnvRemovePath(ExpandConstant('{app}') + '\processinspection\observer');
-      EnvRemovePath(ExpandConstant('{app}') + '\programming\winpython\python');
+      EnvRemovePath(ExpandConstant('{app}') + '\programming\devcpp\TDM-GCC-64\bin');
+      EnvRemovePath(ExpandConstant('{app}') + '\programming\python');
       EnvRemovePath(ExpandConstant('{app}') + '\utilities\winapiexec');
     end
 end;
