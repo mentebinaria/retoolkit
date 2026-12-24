@@ -33,8 +33,6 @@ DefaultGroupName={#MyAppName}
 ; PrivilegesRequired=lowest
 OutputBaseFilename={#MyAppName}_{#MyAppVersion}_setup
 WizardStyle=modern
-Compression=lzma2/ultra64
-SolidCompression=yes
 DiskSpanning=no
 SetupIconFile="Y:\ret\retoolkit.ico"
 UninstallDisplayIcon="{app}\sendto+\retoolkit.ico"
@@ -170,7 +168,6 @@ Name: "processinspection"; Description: "Process Inspection"; Types: full;
 Name: "programming"; Description: "Programming"; Types: full;
 #include "programming\devcpp.iss"
 #include "programming\fasm.iss"
-; #include "programming\winpython.iss"
 #include "programming\python.iss"
 
 [Components]
@@ -301,7 +298,6 @@ begin
     begin
       EnvAddPath(ExpandConstant('{app}') + '\bin');
       if WizardIsComponentSelected('android\dex2jar') then EnvAddPath(ExpandConstant('{app}') + '\android\dex2jar');
-      if WizardIsComponentSelected('compilers\devcpp') then EnvAddPath(ExpandConstant('{app}') + '\compilers\devcpp\TDM-GCC-64\bin');
       if WizardIsComponentSelected('debuggers\hyperdbg') then EnvAddPath(ExpandConstant('{app}') + '\debuggers\hyperdbg');
       if WizardIsComponentSelected('dotnet\de4dot') then EnvAddPath(ExpandConstant('{app}') + '\dotnet\de4dot');
       if WizardIsComponentSelected('ole\lessmsi') then EnvAddPath(ExpandConstant('{app}') + '\ole\lessmsi');
@@ -317,9 +313,8 @@ procedure CurUninstallStepChanged(CurUninstallStep: TUninstallStep);
 begin
     if CurUninstallStep = usPostUninstall then
     begin
-      EnvRemovePath(ExpandConstant('{app}') + '\bin');
       EnvRemovePath(ExpandConstant('{app}') + '\android\dex2jar');
-      EnvRemovePath(ExpandConstant('{app}') + '\compilers\devcpp\TDM-GCC-64\bin');
+      EnvRemovePath(ExpandConstant('{app}') + '\bin');
       EnvRemovePath(ExpandConstant('{app}') + '\debuggers\hyperdbg');
       EnvRemovePath(ExpandConstant('{app}') + '\dotnet\de4dot');
       EnvRemovePath(ExpandConstant('{app}') + '\ole\lessmsi');
