@@ -42,6 +42,12 @@ ArchitecturesInstallIn64BitMode=x64os
 UsePreviousTasks=yes
 ChangesEnvironment=yes
 
+; Compression
+Compression=lzma2/ultra64
+SolidCompression=yes
+LZMADictionarySize=262144
+InternalCompressLevel=ultra64
+
 [Components]
 Name: "android"; Description: "Android Tools"; Types: full;
 #include "android\dex2jar.iss"
@@ -164,7 +170,8 @@ Name: "processinspection"; Description: "Process Inspection"; Types: full;
 Name: "programming"; Description: "Programming"; Types: full;
 #include "programming\devcpp.iss"
 #include "programming\fasm.iss"
-#include "programming\winpython.iss"
+; #include "programming\winpython.iss"
+#include "programming\python.iss"
 
 [Components]
 Name: "signature"; Description: "Signature"; Types: full;
