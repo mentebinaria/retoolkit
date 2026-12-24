@@ -19,7 +19,7 @@
 Name: "dotnet\dotdumper"; Description: "DotDumper"; Types: full;
 
 [Files]
-Source: "{#MySrcDir}\dotnet\dotdumper\*"; DestDir: "{app}\dotnet\dotdumper"; Components: "dotnet\dotdumper"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "{#MySrcDir}\dotnet\dotdumper\*"; Excludes: "*.pdb"; DestDir: "{app}\dotnet\dotdumper"; Components: "dotnet\dotdumper"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Icons]
 Name: "{group}\{#MyAppName}\DotDumper"; Filename: "{app}\dotnet\dotdumper\DotDumperGUI.exe"; Components: "dotnet\dotdumper"
