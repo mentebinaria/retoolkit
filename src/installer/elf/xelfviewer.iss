@@ -20,7 +20,7 @@ Name: "elf\xelfviewer"; Description: "XELFViewer"; Types: full compact;
 
 [Files]
 Source: "{#MySrcDir}\elf\xelfviewer\32\*"; DestDir: "{app}\elf\xelfviewer"; Components: "elf\xelfviewer"; Flags: ignoreversion recursesubdirs createallsubdirs; Check: not Is64BitInstallMode
-Source: "{#MySrcDir}\elf\xelfviewer\64\*"; DestDir: "{app}\elf\xelfviewer"; Components: "elf\xelfviewer"; Flags: ignoreversion recursesubdirs createallsubdirs; Check: Is64BitInstallMode
+; x64 [Files] entry in qt5.iss (grouped for solid compression)
 
 [Icons]
 Name: "{group}\{#MyAppName}\XELFViewer"; Filename: "{app}\elf\xelfviewer\xelfviewer.exe"; WorkingDir: "{app}\elf\xelfviewer\"; Components: "elf\xelfviewer"

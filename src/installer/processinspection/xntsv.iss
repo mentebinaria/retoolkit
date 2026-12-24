@@ -18,8 +18,7 @@
 [Components]
 Name: "processinspection\xntsv"; Description: "XNTSV"; Types: full;
 
-[Files]
-Source: "{#MySrcDir}\processinspection\xntsv\*"; DestDir: "{app}\processinspection\xntsv"; Components: "processinspection\xntsv"; Flags: ignoreversion recursesubdirs createallsubdirs
+; [Files] in qt5.iss (grouped for solid compression)
 
 [Icons]
 Name: "{group}\{#MyAppName}\XNTSV"; Filename: "{app}\processinspection\xntsv\xntsv.exe"; Components: "processinspection\xntsv"

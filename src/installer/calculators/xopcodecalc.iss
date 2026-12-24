@@ -17,8 +17,7 @@
 [Components]
 Name: "calculators\xopcodecalc"; Description: "XOpcodeCalc"; Types: full;
 
-[Files]
-Source: "{#MySrcDir}\calculators\xopcodecalc\*"; DestDir: "{app}\calculators\xopcodecalc"; Components: "calculators\xopcodecalc"; Flags: ignoreversion recursesubdirs createallsubdirs; Check: Is64BitInstallMode
+; [Files] in qt5.iss (grouped for solid compression)
 
 [Icons]
 Name: "{group}\{#MyAppName}\XOpcodeCalc"; Filename: "{app}\calculators\xopcodecalc\xocalc.exe"; WorkingDir: "{app}\calculators\xopcodecalc"; Components: "calculators\xopcodecalc"

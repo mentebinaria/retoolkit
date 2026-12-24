@@ -225,6 +225,9 @@ Root: HKCR; Subkey: "*\shell\retoolkit"; ValueType: string; ValueName: "Position
 Root: HKCR; Subkey: "*\shell\retoolkit\command"; Flags: uninsdeletekey
 Root: HKCR; Subkey: "*\shell\retoolkit\command"; ValueType: string; ValueName: ""; ValueData: "cmd /c ""start /d {app}\sendto+ {app}\sendto+\sendto+_x64.exe ""%1"""""
 
+; Tools sharing the same Qt5 DLLs
+#include "qt5.iss"
+
 ; Add documentation menu
 #include "documentation.iss"
 
