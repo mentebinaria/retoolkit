@@ -14,7 +14,7 @@
 ; limitations under the License.
 
 ; v4.1.2
-; https://www.mitec.cz/wp/mssv/
+; https://www.mitec.cz/app_ssv.html
 
 [Components]
 Name: "ole\ssview"; Description: "Structured Storage Viewer"; Types: full;
