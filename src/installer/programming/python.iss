@@ -12,11 +12,13 @@
 ; See the License for the specific language governing permissions and
 ; limitations under the License.
 
-; v3.13.17 (embeddable package, built with scripts/build_python_package.ps1)
+; v3.13.17 (embeddable package, built with build_scripts/build_python_package.ps1)
 ; https://www.python.org/downloads/windows/
 
 [Components]
 Name: "programming\python"; Description: "Python 3"; Types: full;
 
 [Files]
-Source: "{#MySrcDir}\programming\python\*"; DestDir: "{app}\programming\python"; Components: "programming\python"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "{#MySrcDir}\programming\python\*"; Excludes: "\Scripts\*.exe"; DestDir: "{app}\programming\python"; Components: programming\python or cobaltstrike\1768 or ole\oledump or pdf\pdfid or pdf\pdfparser; Flags: ignoreversion recursesubdirs createallsubdirs
+; The .exe launchers in python\Scripts hardcode the build machine path, so we ship .cmd files instead
+Source: "programming\cmd\python\*.cmd"; DestDir: "{app}\bin"; Components: "programming\python"; Flags: ignoreversion

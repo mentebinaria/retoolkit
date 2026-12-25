@@ -1,0 +1,1 @@
+@"%~dp0..\programming\python\python.exe" -X utf8 -c "import sys, types; sys.argv[0] = 'olemap'; sys.modules['easygui'] = types.ModuleType('easygui'); from oletools.olemap import main; sys.exit(main())" %*

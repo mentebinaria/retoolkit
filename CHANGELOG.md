@@ -5,6 +5,7 @@
 * Added:
    * Useful documentation in malware analysis and reverse engineering
    * Python embedded (replaced WinPython)
+   * Commands available in `PATH`: `1768`, `autoit-ripper`, `frida`, `frida-apk`, `frida-compile`, `frida-create`, `frida-discover`, `frida-itrace`, `frida-join`, `frida-kill`, `frida-ls`, `frida-ls-devices`, `frida-pm`, `frida-ps`, `frida-pull`, `frida-push`, `frida-rm`, `frida-strace`, `frida-trace`, `ftguess`, `malduck`, `mraptor`, `msodde`, `msoffcrypto-tool`, `oledir`, `oledump`, `olefile`, `oleid`, `olemap`, `olemeta`, `oleobj`, `oletimes`, `olevba`, `pcodedmp`, `pdf-parser`, `pdfid`, `pip`, `pyxswf`, `rtfobj`, and `xlmdeobfuscator`
 
 * Changes:
    * Re-enabled compression to help with \[[#108](https://github.com/mentebinaria/retoolkit/issues/108)\]
@@ -16,9 +17,12 @@
    * JADX now runs from its own executable with a bundled JRE, so it no longer depends on the JDK
    * x64dbg documentation shortcut now opens the online help
    * PDB files are no longer included for HyperDbg, ImHex, and DotDumper
+   * oledump, pdfid, pdf-parser, and 1768 now have their own directories
+   * Python `Scripts` directory added to `PATH`
 
 * Fixed:
    * JDK is now installed when dex2jar, JD-GUI, or Recaf is selected
+   * Python is now installed when oledump, pdfid, pdf-parser, or 1768 is selected
    * Recaf and Exeinfo PE Start menu shortcuts
    * Dev-C++ tools path in `PATH`
    * Linux kernel system calls documentation link

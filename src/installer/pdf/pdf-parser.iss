@@ -20,4 +20,5 @@
 Name: "pdf\pdfparser"; Description: "pdf-parser"; Types: full;
 
 [Files]
-Source: "{#MySrcDir}\pdf\pdf-parser\pdf-parser.py"; DestDir: "{app}\programming\winpython\scripts"; Components: "pdf\pdfparser"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "{#MySrcDir}\pdf\pdf-parser\pdf-parser.py"; DestDir: "{app}\pdf\pdf-parser"; Components: "pdf\pdfparser"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "programming\cmd\pdf-parser.cmd"; DestDir: "{app}\bin"; Components: "pdf\pdfparser"; Flags: ignoreversion

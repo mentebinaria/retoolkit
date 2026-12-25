@@ -19,4 +19,5 @@
 Name: "pdf\pdfid"; Description: "pdfid"; Types: full;
 
 [Files]
-Source: "{#MySrcDir}\pdf\pdfid\*"; DestDir: "{app}\programming\winpython\scripts\pdfid"; Components: "pdf\pdfid"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "{#MySrcDir}\pdf\pdfid\*"; DestDir: "{app}\pdf\pdfid"; Components: "pdf\pdfid"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "programming\cmd\pdfid.cmd"; DestDir: "{app}\bin"; Components: "pdf\pdfid"; Flags: ignoreversion

@@ -19,4 +19,5 @@
 Name: "ole\oledump"; Description: "oledump"; Types: full;
 
 [Files]
-Source: "{#MySrcDir}\ole\oledump\*"; DestDir: "{app}\programming\winpython\scripts\oledump"; Components: "ole\oledump"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "{#MySrcDir}\ole\oledump\*"; DestDir: "{app}\ole\oledump"; Components: "ole\oledump"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "programming\cmd\oledump.cmd"; DestDir: "{app}\bin"; Components: "ole\oledump"; Flags: ignoreversion

@@ -17,7 +17,7 @@
 #define MyAppVersion "2026.12"
 #define MyAppPublisher "Mente Binária"
 #define MyAppURL "https://github.com/mentebinaria/retoolkit"
-#define MySrcDir "Y:\ret"
+#define MySrcDir "Z:\ret"
 
 [Setup]
 AppId={{BB46345D-F5E9-408E-AA39-64A5EDD92E30}
@@ -34,7 +34,7 @@ DefaultGroupName={#MyAppName}
 OutputBaseFilename={#MyAppName}_{#MyAppVersion}_setup
 WizardStyle=modern
 DiskSpanning=no
-SetupIconFile="Y:\ret\retoolkit.ico"
+SetupIconFile="Z:\ret\retoolkit.ico"
 UninstallDisplayIcon="{app}\sendto+\retoolkit.ico"
 ArchitecturesInstallIn64BitMode=x64os
 UsePreviousTasks=yes
@@ -305,6 +305,7 @@ begin
       if WizardIsComponentSelected('processinspection\observer') then EnvAddPath(ExpandConstant('{app}') + '\processinspection\observer');
       if WizardIsComponentSelected('programming\devcpp') then EnvAddPath(ExpandConstant('{app}') + '\programming\devcpp\TDM-GCC-64\bin');
       if WizardIsComponentSelected('programming\python') then EnvAddPath(ExpandConstant('{app}') + '\programming\python');
+      if WizardIsComponentSelected('programming\python') then EnvAddPath(ExpandConstant('{app}') + '\programming\python\Scripts');
       if WizardIsComponentSelected('utilities\winapiexec') then EnvAddPath(ExpandConstant('{app}') + '\utilities\winapiexec');
     end
 end;
@@ -322,6 +323,7 @@ begin
       EnvRemovePath(ExpandConstant('{app}') + '\processinspection\observer');
       EnvRemovePath(ExpandConstant('{app}') + '\programming\devcpp\TDM-GCC-64\bin');
       EnvRemovePath(ExpandConstant('{app}') + '\programming\python');
+      EnvRemovePath(ExpandConstant('{app}') + '\programming\python\Scripts');
       EnvRemovePath(ExpandConstant('{app}') + '\utilities\winapiexec');
     end
 end;
