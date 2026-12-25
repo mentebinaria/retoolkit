@@ -2,28 +2,88 @@
 
 ## 2026.12
 
-* Updated current tools.
+* Added:
+   * Useful documentation in malware analysis and reverse engineering
+   * Python embedded (replaced WinPython)
+
+* Changes:
+   * Re-enabled compression to help with \[[#108](https://github.com/mentebinaria/retoolkit/issues/108)\]
+   * Enabled solid compression
+   * Grouped @horsicq software together to help solid compression
+   * Removed hotkey
+   * Setup is now a single file (disabled disk spanning)
+   * Python is now available through `PATH` only (IDLE and Python Command Prompt shortcuts were removed along with WinPython)
+   * JADX now runs from its own executable with a bundled JRE, so it no longer depends on the JDK
+   * x64dbg documentation shortcut now opens the online help
+   * PDB files are no longer included for HyperDbg, ImHex, and DotDumper
+
+* Fixed:
+   * JDK is now installed when dex2jar, JD-GUI, or Recaf is selected
+   * Recaf and Exeinfo PE Start menu shortcuts
+   * Dev-C++ tools path in `PATH`
+   * Linux kernel system calls documentation link
+
+* Removed:
+   * strings (there's already a strings command in `programming\devcpp\TDM-GCC-64\bin`)
+   * WinPython (replaced with Python embedded)
+   * PE Unmapper and RunDotNetDll documentation links (the tools are still included)
+
+* Updated:
+   * 4n4lDetector v3.6
+   * 7-Zip v26.06
+   * capa v10.0.0
+   * Cutter v2.5.0
+   * CyberChef v11.6.0
+   * Detect It Easy (DIE) v4.0.0
+   * dnSpyEx v6.6.0
+   * dz6 v0.8.0
+   * Exeinfo PE v0.0.9.9
+   * Firefox v161.0.1
+   * FLOSS v3.2.0
+   * Ghidra v12.2
+   * GoReSym v3.4.1
+   * HyperDbg v0.25.1
+   * ILSpy v11.3
+   * JADX v1.5.7
+   * lessmsi v2.12.14
+   * Multiline Ultimate Assembler x64dbg plugin v2.3.9
+   * Nmap v7.993
+   * Notepad++ v8.9.9
+   * Npcap v1.90
+   * PE-bear v0.7.2
+   * PPEE (Puppy) v1.16
+   * redress v1.2.109
+   * System Informer v4.0.26241.138
+   * UPX v5.3.1
+   * UWPSpy v1.5.4
+   * VirusTotal CLI (vt) v1.3.1
+   * WinObjEx64 v2.1.2
+   * Wireshark v5.0.0
+   * x64dbg snapshot 2026-05-27
+   * YARA v4.6.0
+   * YARA-X v1.25.0
+   
 
 ## 2026.04
 
 * Added: 
-   * dz6 hex editor.
-   * Firefox.
-   * Frida. \[[#97](https://github.com/mentebinaria/retoolkit/issues/97)\]
-   * PPEE (Puppy). \[[#92](https://github.com/mentebinaria/retoolkit/issues/92)\]
-   * Wireshark. \[[#88](https://github.com/mentebinaria/retoolkit/issues/88)\]
+   * dz6 hex editor
+   * Firefox
+   * Frida \[[#97](https://github.com/mentebinaria/retoolkit/issues/97)\]
+   * PPEE (Puppy) \[[#92](https://github.com/mentebinaria/retoolkit/issues/92)\]
+   * Wireshark \[[#88](https://github.com/mentebinaria/retoolkit/issues/88)\]
 
 * Changes:
-   * Regshot was moved to Utilities.
+   * Regshot was moved to Utilities
 
 ## 2025.04
 
 * Added:
-    * YARA-X.
+    * YARA-X
 
 * Changes:
-    * pev was renamed to readpe.
-    * Setup program now is split into multiple files.
+    * pev was renamed to readpe
+    * Setup program now is split into multiple files
    
 
 ## 2023.10
@@ -39,7 +99,7 @@
 * Changes:
     * Windows Update Blocker is now explictly added as a tool, so users can enable or disable Windows Updates as they wish. \[[#90](https://github.com/mentebinaria/retoolkit/issues/90)\]
     * retoolkit shortcut moved from "Send to" folder to the root of the right click menu. \[[#57](https://github.com/mentebinaria/retoolkit/issues/57)\]
-    * Added uninstall icon.
+    * Added uninstall icon
 
 ## 2023.05
 
@@ -80,13 +140,13 @@
 ## 2022.10
 
 * Added tools:
-    * AutoIt-Ripper.
+    * AutoIt-Ripper
     * Bazzar \[[#51](https://github.com/mentebinaria/retoolkit/issues/51)\].
     * ExtremeDumper \[[#56](https://github.com/mentebinaria/retoolkit/issues/56)\].
-    * HxD.
+    * HxD
     * HyperDbg \[[#53](https://github.com/mentebinaria/retoolkit/issues/53)\].
-    * OpenHashTab.
-    * WinAPI Search.
+    * OpenHashTab
+    * WinAPI Search
     * xSelectBlock x64dbg plugin, previously removed by mistake.
 
 * Removed tools:
