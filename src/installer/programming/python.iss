@@ -12,8 +12,8 @@
 ; See the License for the specific language governing permissions and
 ; limitations under the License.
 
-; Winpython64-3.13.18.0dot.zip
-; https://github.com/winpython/winpython
+; v3.13.17 (embeddable package, built with scripts/build_python_package.ps1)
+; https://www.python.org/downloads/windows/
 
 [Components]
 Name: "programming\python"; Description: "Python 3"; Types: full;
