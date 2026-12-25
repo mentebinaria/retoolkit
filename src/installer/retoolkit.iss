@@ -303,7 +303,7 @@ begin
       if WizardIsComponentSelected('ole\lessmsi') then EnvAddPath(ExpandConstant('{app}') + '\ole\lessmsi');
       if WizardIsComponentSelected('ole\officemalscanner') then EnvAddPath(ExpandConstant('{app}') + '\ole\officemalscanner');
       if WizardIsComponentSelected('processinspection\observer') then EnvAddPath(ExpandConstant('{app}') + '\processinspection\observer');
-      if WizardIsComponentSelected('programming\devcpp') then EnvAddPath(ExpandConstant('{app}') + 'programming\devcpp\TDM-GCC-64\bin');
+      if WizardIsComponentSelected('programming\devcpp') then EnvAddPath(ExpandConstant('{app}') + '\programming\devcpp\TDM-GCC-64\bin');
       if WizardIsComponentSelected('programming\python') then EnvAddPath(ExpandConstant('{app}') + '\programming\python');
       if WizardIsComponentSelected('utilities\winapiexec') then EnvAddPath(ExpandConstant('{app}') + '\utilities\winapiexec');
     end
